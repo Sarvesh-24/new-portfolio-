@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import ProjectCard from "../components/ProjectCard";
-import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaGithub } from "react-icons/fa";
-import { SiTailwindcss, SiJavascript, SiMongodb } from "react-icons/si";
+import { FaReact, FaNodeJs, FaHtml5, FaCss3Alt, FaGithub, FaAws, FaGitAlt, FaDocker } from "react-icons/fa";
+import { SiTailwindcss, SiJavascript, SiMongodb, SiKubernetes } from "react-icons/si";
 import ContactForm from "../components/ContactForm";
 import ResumeSection from "../components/ResumeSection";
 import Footer from "../components/Footer";
@@ -95,50 +95,54 @@ export default function Home() {
       </section>
 
       {/* About Me Section */}
-      <section
-        id="about"
-        className="py-16 px-6 bg-gray-50 dark:bg-gray-900 relative z-10"
-      >
-        <motion.h2
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-          className="text-3xl font-bold text-center mb-10 dark:text-white"
-        >
-          About Me
-        </motion.h2>
+    <section className="py-16 px-6 bg-transparent dark:bg-transparent">
 
-        <div className="max-w-5xl mx-auto text-center text-gray-700 dark:text-gray-300">
-          <p className="mb-8 leading-relaxed">
-            I’m a passionate software developer with a love for creating
-            interactive, modern, and user-friendly web applications. I enjoy
-            problem-solving, exploring new technologies, and turning ideas into
-            functional digital products.
-          </p>
-        </div>
+  <motion.h2
+    initial={{ opacity: 0, y: 30 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    transition={{ duration: 0.6 }}
+    viewport={{ once: true }}
+    className="text-3xl font-bold text-center mb-10 dark:text-white"
+  >
+    About Me
+  </motion.h2>
 
-        {/* Skills Grid */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          transition={{ duration: 0.6 }}
-          viewport={{ once: true }}
-          className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-6 max-w-4xl mx-auto mt-10"
-        >
-          <FaReact className="text-blue-400 text-5xl mx-auto" title="React" />
-          <SiTailwindcss className="text-teal-400 text-5xl mx-auto" title="Tailwind CSS" />
-          <SiJavascript className="text-yellow-400 text-5xl mx-auto" title="JavaScript" />
-          <FaNodeJs className="text-green-500 text-5xl mx-auto" title="Node.js" />
-          <SiMongodb className="text-green-400 text-5xl mx-auto" title="MongoDB" />
-          <FaHtml5 className="text-orange-500 text-5xl mx-auto" title="HTML5" />
-          <FaCss3Alt className="text-blue-500 text-5xl mx-auto" title="CSS3" />
-          <FaGithub className="text-gray-800 dark:text-gray-200 text-5xl mx-auto" title="GitHub" />
-        </motion.div>
-      </section>
+  <div className="max-w-5xl mx-auto text-center text-gray-700 dark:text-gray-300">
+    <p className="mb-8 leading-relaxed">
+      I’m a passionate software developer with a love for creating
+      interactive, modern, and user-friendly web applications. I enjoy
+      problem-solving, exploring new technologies, and turning ideas into
+      functional digital products.
+    </p>
+  </div>
+
+  {/* Skills Grid */}
+  <motion.div
+    initial={{ opacity: 0 }}
+    whileInView={{ opacity: 1 }}
+    transition={{ duration: 0.6 }}
+    viewport={{ once: true }}
+    className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-8 gap-6 max-w-5xl       mx-auto mt-10"
+  >
+    <FaReact className="text-blue-400 text-5xl mx-auto" title="React" />
+    <SiTailwindcss className="text-teal-400 text-5xl mx-auto" title="Tailwind CSS" />
+    <SiJavascript className="text-yellow-400 text-5xl mx-auto" title="JavaScript" />
+    <FaNodeJs className="text-green-500 text-5xl mx-auto" title="Node.js" />
+    <SiMongodb className="text-green-400 text-5xl mx-auto" title="MongoDB" />
+    <FaHtml5 className="text-orange-500 text-5xl mx-auto" title="HTML5" />
+    <FaCss3Alt className="text-blue-500 text-5xl mx-auto" title="CSS3" />
+    <FaGithub className="text-gray-800 dark:text-gray-200 text-5xl mx-auto" title="GitHub" />
+    <SiKubernetes className="text-blue-500 text-5xl mx-auto" title="Kubernetes" />
+    <FaAws className="text-orange-400 text-5xl mx-auto" title="AWS" />
+    <FaGitAlt className="text-red-500 text-5xl mx-auto" title="Git" />
+    <FaDocker className="text-blue-400 text-5xl mx-auto" title="Docker" />
+  </motion.div>
+</section>
+
 
       {/* Experience Section */}
-      <section id="experience" className="py-16 px-6 bg-gray-50 dark:bg-gray-900 relative z-10">
+<section className="py-16 px-6 bg-transparent dark:bg-transparent">
+
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -190,7 +194,8 @@ export default function Home() {
       </section>
 
       {/* Education Section */}
-      <section id="education" className="py-16 px-6 bg-gray-100 dark:bg-gray-800 relative z-10">
+      <section className="py-16 px-6 bg-transparent dark:bg-transparent">
+
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -242,10 +247,8 @@ export default function Home() {
       </section>
 
       {/* Projects Section */}
-      <section
-        id="projects"
-        className="py-16 px-6 bg-gray-100 dark:bg-gray-900 relative z-10"
-      >
+      <section className="py-16 px-6 bg-transparent dark:bg-transparent">
+
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -298,13 +301,10 @@ export default function Home() {
           </a>
         </div>
       </section> */}
-      <section>
+      <section className="py-16 px-6 bg-transparent dark:bg-transparent">
         <ResumeSection />
       </section>
-        <section
-        id="contact"
-        className="py-16 px-6 bg-gray-200 dark:bg-gray-800 relative z-10"
-        >
+       <section className="py-16 px-6 bg-transparent dark:bg-transparent">
         <motion.h2
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
